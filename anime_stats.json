@@ -1,11 +1,11 @@
 {
   "latest_snapshot": {
-    "generated_at": 1795959647,
+    "generated_at": 1796054353,
     "list_anime": 864,
     "tracked_anime": 864,
     "status_counts": {
-      "COMPLETED": 433,
-      "CURRENT": 78,
+      "COMPLETED": 435,
+      "CURRENT": 76,
       "DROPPED": 7,
       "PAUSED": 11,
       "PLANNING": 335,
@@ -13,11 +13,11 @@
     },
     "category_counts": {
       "favourite": 0,
-      "watching": 78,
+      "watching": 76,
       "muted": 0,
-      "other": 786
+      "other": 788
     },
-    "upcoming_next_24h": 14,
+    "upcoming_next_24h": 8,
     "upcoming_next_7d": 59,
     "schedule_events_last_7d": {
       "delay": 2,
@@ -27,20 +27,20 @@
       "restored": 0
     }
   },
-  "updated_at": 1795959647,
+  "updated_at": 1796054353,
   "delivery": {
-    "anilist_requests": 474,
+    "anilist_requests": 495,
     "anilist_errors": 0,
     "anilist_retries": 0,
-    "discord_requests": 86,
-    "discord_successes": 86,
+    "discord_requests": 91,
+    "discord_successes": 91,
     "discord_errors": 0,
     "discord_retries": 0,
-    "reminders_sent": 114,
-    "intelligence_events_sent": 17,
-    "morning_digests_sent": 23,
-    "weekly_calendars_sent": 3,
-    "last_run_at": 1795959647,
+    "reminders_sent": 115,
+    "intelligence_events_sent": 19,
+    "morning_digests_sent": 24,
+    "weekly_calendars_sent": 4,
+    "last_run_at": 1796054353,
     "last_run_api_errors": 0,
     "last_run_discord_errors": 0
   },
@@ -319,11 +319,22 @@
       "intelligence_events_sent": 2,
       "morning_digest_sent": true,
       "weekly_calendar_sent": false
+    },
+    {
+      "at": 1796054353,
+      "anilist_requests": 21,
+      "anilist_errors": 0,
+      "discord_requests": 5,
+      "discord_errors": 0,
+      "reminders_sent": 1,
+      "intelligence_events_sent": 2,
+      "morning_digest_sent": true,
+      "weekly_calendar_sent": true
     }
   ],
-  "last_morning_digest_date": "2026-11-29",
-  "last_weekly_calendar": "2026-W48",
-  "last_weekly_report": "2026-W48",
+  "last_morning_digest_date": "2026-11-30",
+  "last_weekly_calendar": "2026-W49",
+  "last_weekly_report": "2026-W49",
   "weekly_reports": [
     {
       "generated_at": 1794230054,
@@ -453,6 +464,50 @@
         "morning_digests_sent": 17,
         "weekly_calendars_sent": 3,
         "last_run_at": 1795446636,
+        "last_run_api_errors": 0,
+        "last_run_discord_errors": 0
+      }
+    },
+    {
+      "generated_at": 1796054353,
+      "list_anime": 864,
+      "tracked_anime": 864,
+      "status_counts": {
+        "COMPLETED": 435,
+        "CURRENT": 76,
+        "DROPPED": 7,
+        "PAUSED": 11,
+        "PLANNING": 335,
+        "REPEATING": 0
+      },
+      "category_counts": {
+        "favourite": 0,
+        "watching": 76,
+        "muted": 0,
+        "other": 788
+      },
+      "upcoming_next_24h": 8,
+      "upcoming_next_7d": 59,
+      "schedule_events_last_7d": {
+        "delay": 2,
+        "moved_earlier": 4,
+        "schedule_replaced": 1,
+        "missing": 2,
+        "restored": 0
+      },
+      "delivery_health": {
+        "anilist_requests": 495,
+        "anilist_errors": 0,
+        "anilist_retries": 0,
+        "discord_requests": 91,
+        "discord_successes": 91,
+        "discord_errors": 0,
+        "discord_retries": 0,
+        "reminders_sent": 115,
+        "intelligence_events_sent": 19,
+        "morning_digests_sent": 24,
+        "weekly_calendars_sent": 4,
+        "last_run_at": 1796054353,
         "last_run_api_errors": 0,
         "last_run_discord_errors": 0
       }
