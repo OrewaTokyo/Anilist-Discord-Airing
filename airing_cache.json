@@ -1,6 +1,6 @@
 {
   "username": "Orewatokyo",
-  "updated_at": 1796659165,
+  "updated_at": 1796705776,
   "media_ids": [
     20,
     21,
@@ -186,6 +186,7 @@
     16319,
     16444,
     16782,
+    16870,
     17113,
     17265,
     17491,
@@ -205,6 +206,7 @@
     20665,
     20671,
     20678,
+    20694,
     20698,
     20722,
     20735,
@@ -324,6 +326,7 @@
     108511,
     108759,
     109261,
+    109403,
     109492,
     110229,
     111321,
@@ -458,6 +461,7 @@
     154412,
     154454,
     154459,
+    154473,
     154587,
     154692,
     154745,
@@ -583,7 +587,6 @@
     178433,
     178434,
     178445,
-    178467,
     178548,
     178754,
     178789,
@@ -1683,6 +1686,10 @@
       "status": "COMPLETED"
     },
     {
+      "media_id": 16870,
+      "status": "COMPLETED"
+    },
+    {
       "media_id": 17113,
       "status": "COMPLETED"
     },
@@ -1696,7 +1703,7 @@
     },
     {
       "media_id": 17549,
-      "status": "PLANNING"
+      "status": "COMPLETED"
     },
     {
       "media_id": 17777,
@@ -1759,6 +1766,10 @@
       "status": "COMPLETED"
     },
     {
+      "media_id": 20694,
+      "status": "COMPLETED"
+    },
+    {
       "media_id": 20698,
       "status": "COMPLETED"
     },
@@ -1788,7 +1799,7 @@
     },
     {
       "media_id": 20807,
-      "status": "PLANNING"
+      "status": "COMPLETED"
     },
     {
       "media_id": 20920,
@@ -1808,7 +1819,7 @@
     },
     {
       "media_id": 20997,
-      "status": "CURRENT"
+      "status": "COMPLETED"
     },
     {
       "media_id": 21110,
@@ -2032,7 +2043,7 @@
     },
     {
       "media_id": 100668,
-      "status": "PLANNING"
+      "status": "COMPLETED"
     },
     {
       "media_id": 100722,
@@ -2235,6 +2246,10 @@
       "status": "COMPLETED"
     },
     {
+      "media_id": 109403,
+      "status": "COMPLETED"
+    },
+    {
       "media_id": 109492,
       "status": "COMPLETED"
     },
@@ -2264,7 +2279,7 @@
     },
     {
       "media_id": 112323,
-      "status": "PLANNING"
+      "status": "COMPLETED"
     },
     {
       "media_id": 112608,
@@ -2524,7 +2539,7 @@
     },
     {
       "media_id": 139095,
-      "status": "PAUSED"
+      "status": "COMPLETED"
     },
     {
       "media_id": 139518,
@@ -2771,6 +2786,10 @@
       "status": "COMPLETED"
     },
     {
+      "media_id": 154473,
+      "status": "COMPLETED"
+    },
+    {
       "media_id": 154587,
       "status": "PLANNING"
     },
@@ -2904,7 +2923,7 @@
     },
     {
       "media_id": 162804,
-      "status": "PLANNING"
+      "status": "COMPLETED"
     },
     {
       "media_id": 162890,
@@ -2932,7 +2951,7 @@
     },
     {
       "media_id": 164172,
-      "status": "PLANNING"
+      "status": "COMPLETED"
     },
     {
       "media_id": 164702,
@@ -3064,7 +3083,7 @@
     },
     {
       "media_id": 170468,
-      "status": "PLANNING"
+      "status": "COMPLETED"
     },
     {
       "media_id": 170577,
@@ -3084,7 +3103,7 @@
     },
     {
       "media_id": 170942,
-      "status": "PLANNING"
+      "status": "COMPLETED"
     },
     {
       "media_id": 171018,
@@ -3216,7 +3235,7 @@
     },
     {
       "media_id": 177552,
-      "status": "PLANNING"
+      "status": "COMPLETED"
     },
     {
       "media_id": 177637,
@@ -3269,10 +3288,6 @@
     {
       "media_id": 178445,
       "status": "COMPLETED"
-    },
-    {
-      "media_id": 178467,
-      "status": "PLANNING"
     },
     {
       "media_id": 178548,
@@ -3372,7 +3387,7 @@
     },
     {
       "media_id": 180794,
-      "status": "PLANNING"
+      "status": "COMPLETED"
     },
     {
       "media_id": 180894,

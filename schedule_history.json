@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": 1796659165,
+  "updated_at": 1796705776,
   "airings": {
     "203275_ep1": {
       "media_id": 203275,
@@ -1997,7 +1997,7 @@
       "airing_at": 1796652000,
       "first_seen_at": 1794923065,
       "last_seen_at": 1796565002,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 1,
       "changes": [
         {
@@ -3539,7 +3539,7 @@
       "airing_at": 1796646600,
       "first_seen_at": 1796054353,
       "last_seen_at": 1796565002,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 1,
       "changes": []
     },
@@ -3551,7 +3551,7 @@
       "airing_at": 1796648400,
       "first_seen_at": 1796054353,
       "last_seen_at": 1796565002,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 1,
       "changes": []
     },
@@ -3563,7 +3563,7 @@
       "airing_at": 1796662800,
       "first_seen_at": 1796107248,
       "last_seen_at": 1796659165,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3574,7 +3574,7 @@
       "schedule_id": "424320",
       "airing_at": 1796732700,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3586,7 +3586,7 @@
       "schedule_id": "420425",
       "airing_at": 1796734800,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3598,7 +3598,7 @@
       "schedule_id": "418486",
       "airing_at": 1796738400,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3612,7 +3612,7 @@
       "first_seen_at": 1796362094,
       "last_seen_at": 1796565002,
       "status": "scheduled",
-      "missing_checks": 1,
+      "missing_checks": 2,
       "changes": []
     },
     "198727_ep9": {
@@ -3622,7 +3622,7 @@
       "schedule_id": "422546",
       "airing_at": 1796738400,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3634,7 +3634,7 @@
       "schedule_id": "422449",
       "airing_at": 1796740200,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3646,7 +3646,7 @@
       "schedule_id": "423626",
       "airing_at": 1796742000,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3658,7 +3658,7 @@
       "schedule_id": "422064",
       "airing_at": 1796819400,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3670,7 +3670,7 @@
       "schedule_id": "420161",
       "airing_at": 1796821200,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3682,7 +3682,7 @@
       "schedule_id": "424357",
       "airing_at": 1796827500,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3694,7 +3694,7 @@
       "schedule_id": "418803",
       "airing_at": 1796830200,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3706,7 +3706,7 @@
       "schedule_id": "419821",
       "airing_at": 1796830200,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3718,7 +3718,7 @@
       "schedule_id": "420125",
       "airing_at": 1796831100,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3730,7 +3730,7 @@
       "schedule_id": "419090",
       "airing_at": 1796905800,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3742,7 +3742,7 @@
       "schedule_id": "424270",
       "airing_at": 1796914560,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3754,7 +3754,7 @@
       "schedule_id": "417148",
       "airing_at": 1796914800,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3766,7 +3766,7 @@
       "schedule_id": "418969",
       "airing_at": 1796914800,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3778,7 +3778,7 @@
       "schedule_id": "421811",
       "airing_at": 1796914800,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3790,7 +3790,7 @@
       "schedule_id": "423398",
       "airing_at": 1796914800,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3802,7 +3802,7 @@
       "schedule_id": "417009",
       "airing_at": 1796916360,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3814,7 +3814,7 @@
       "schedule_id": "418829",
       "airing_at": 1796920080,
       "first_seen_at": 1796362094,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3826,7 +3826,7 @@
       "schedule_id": "423203",
       "airing_at": 1796990400,
       "first_seen_at": 1796393036,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3838,7 +3838,7 @@
       "schedule_id": "424370",
       "airing_at": 1796991900,
       "first_seen_at": 1796393036,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3873,7 +3873,7 @@
       "schedule_id": "418791",
       "airing_at": 1796997600,
       "first_seen_at": 1796393036,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3885,7 +3885,7 @@
       "schedule_id": "418474",
       "airing_at": 1796999400,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3897,7 +3897,7 @@
       "schedule_id": "422245",
       "airing_at": 1796999400,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3909,7 +3909,7 @@
       "schedule_id": "421098",
       "airing_at": 1797001200,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3921,7 +3921,7 @@
       "schedule_id": "424296",
       "airing_at": 1797006180,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3933,7 +3933,7 @@
       "schedule_id": "380073",
       "airing_at": 1797062400,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3945,7 +3945,7 @@
       "schedule_id": "422497",
       "airing_at": 1797064200,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3957,7 +3957,7 @@
       "schedule_id": "424105",
       "airing_at": 1797066000,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3969,7 +3969,7 @@
       "schedule_id": "421847",
       "airing_at": 1797067500,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3981,7 +3981,7 @@
       "schedule_id": "419834",
       "airing_at": 1797076800,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -3993,7 +3993,7 @@
       "schedule_id": "421892",
       "airing_at": 1797080400,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4005,7 +4005,7 @@
       "schedule_id": "420151",
       "airing_at": 1797082200,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4017,7 +4017,7 @@
       "schedule_id": "419560",
       "airing_at": 1797084000,
       "first_seen_at": 1796565002,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4029,7 +4029,7 @@
       "schedule_id": "423122",
       "airing_at": 1797085800,
       "first_seen_at": 1796565002,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4041,7 +4041,7 @@
       "schedule_id": "420249",
       "airing_at": 1797086700,
       "first_seen_at": 1796565002,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4053,7 +4053,7 @@
       "schedule_id": "422403",
       "airing_at": 1797087600,
       "first_seen_at": 1796565002,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4065,7 +4065,7 @@
       "schedule_id": "424445",
       "airing_at": 1797089400,
       "first_seen_at": 1796565002,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4077,7 +4077,7 @@
       "schedule_id": "419572",
       "airing_at": 1797093000,
       "first_seen_at": 1796565002,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4089,7 +4089,7 @@
       "schedule_id": "423033",
       "airing_at": 1797147000,
       "first_seen_at": 1796565002,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4101,7 +4101,7 @@
       "schedule_id": "422232",
       "airing_at": 1797148800,
       "first_seen_at": 1796565002,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4113,7 +4113,7 @@
       "schedule_id": "419797",
       "airing_at": 1797165000,
       "first_seen_at": 1796565002,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4125,7 +4125,7 @@
       "schedule_id": "418259",
       "airing_at": 1797166800,
       "first_seen_at": 1796565002,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4137,7 +4137,7 @@
       "schedule_id": "424308",
       "airing_at": 1797171300,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4149,7 +4149,7 @@
       "schedule_id": "419236",
       "airing_at": 1797172200,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4161,7 +4161,7 @@
       "schedule_id": "419258",
       "airing_at": 1797172200,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4173,7 +4173,7 @@
       "schedule_id": "419620",
       "airing_at": 1797172200,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4185,7 +4185,7 @@
       "schedule_id": "419905",
       "airing_at": 1797172200,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4197,7 +4197,7 @@
       "schedule_id": "422109",
       "airing_at": 1797173100,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4209,7 +4209,7 @@
       "schedule_id": "417507",
       "airing_at": 1797174000,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4221,7 +4221,7 @@
       "schedule_id": "419336",
       "airing_at": 1797177900,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4233,7 +4233,7 @@
       "schedule_id": "419211",
       "airing_at": 1797178800,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4245,7 +4245,7 @@
       "schedule_id": "422536",
       "airing_at": 1797184800,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4257,7 +4257,7 @@
       "schedule_id": "420075",
       "airing_at": 1797251400,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4269,7 +4269,7 @@
       "schedule_id": "423421",
       "airing_at": 1797253200,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -4281,7 +4281,19 @@
       "schedule_id": "424241",
       "airing_at": 1797256800,
       "first_seen_at": 1796659165,
-      "last_seen_at": 1796659165,
+      "last_seen_at": 1796705776,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "160803_ep11": {
+      "media_id": 160803,
+      "episode": 11,
+      "title": "MAGICAL GIRL RAISING PROJECT restart",
+      "schedule_id": "418912",
+      "airing_at": 1797267600,
+      "first_seen_at": 1796705776,
+      "last_seen_at": 1796705776,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []

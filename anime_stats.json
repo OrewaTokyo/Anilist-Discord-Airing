@@ -1,23 +1,23 @@
 {
   "latest_snapshot": {
-    "generated_at": 1796659165,
-    "list_anime": 942,
-    "tracked_anime": 942,
+    "generated_at": 1796705776,
+    "list_anime": 945,
+    "tracked_anime": 945,
     "status_counts": {
-      "COMPLETED": 518,
-      "CURRENT": 73,
+      "COMPLETED": 534,
+      "CURRENT": 72,
       "DROPPED": 7,
-      "PAUSED": 9,
-      "PLANNING": 335,
+      "PAUSED": 8,
+      "PLANNING": 324,
       "REPEATING": 0
     },
     "category_counts": {
       "favourite": 0,
-      "watching": 73,
+      "watching": 72,
       "muted": 0,
-      "other": 869
+      "other": 873
     },
-    "upcoming_next_24h": 7,
+    "upcoming_next_24h": 6,
     "upcoming_next_7d": 58,
     "schedule_events_last_7d": {
       "delay": 0,
@@ -27,20 +27,20 @@
       "restored": 0
     }
   },
-  "updated_at": 1796659165,
+  "updated_at": 1796705776,
   "delivery": {
-    "anilist_requests": 607,
+    "anilist_requests": 629,
     "anilist_errors": 0,
     "anilist_retries": 0,
-    "discord_requests": 108,
-    "discord_successes": 108,
+    "discord_requests": 110,
+    "discord_successes": 110,
     "discord_errors": 0,
     "discord_retries": 0,
     "reminders_sent": 136,
     "intelligence_events_sent": 20,
-    "morning_digests_sent": 29,
+    "morning_digests_sent": 30,
     "weekly_calendars_sent": 5,
-    "last_run_at": 1796659165,
+    "last_run_at": 1796705776,
     "last_run_api_errors": 0,
     "last_run_discord_errors": 0
   },
@@ -396,9 +396,20 @@
       "intelligence_events_sent": 1,
       "morning_digest_sent": true,
       "weekly_calendar_sent": true
+    },
+    {
+      "at": 1796705776,
+      "anilist_requests": 22,
+      "anilist_errors": 0,
+      "discord_requests": 2,
+      "discord_errors": 0,
+      "reminders_sent": 0,
+      "intelligence_events_sent": 0,
+      "morning_digest_sent": true,
+      "weekly_calendar_sent": false
     }
   ],
-  "last_morning_digest_date": "2026-12-07",
+  "last_morning_digest_date": "2026-12-08",
   "last_weekly_calendar": "2026-W50",
   "last_weekly_report": "2026-W50",
   "weekly_reports": [
