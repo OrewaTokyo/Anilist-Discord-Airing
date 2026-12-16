@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": 1796747027,
+  "updated_at": 1797435243,
   "airings": {
     "203275_ep1": {
       "media_id": 203275,
@@ -3575,7 +3575,7 @@
       "airing_at": 1796732700,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796705776,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 1,
       "changes": []
     },
@@ -3587,7 +3587,7 @@
       "airing_at": 1796734800,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796705776,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 1,
       "changes": []
     },
@@ -3599,7 +3599,7 @@
       "airing_at": 1796738400,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796705776,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 1,
       "changes": []
     },
@@ -3611,7 +3611,7 @@
       "airing_at": 1797343200,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": [
         {
@@ -3635,7 +3635,7 @@
       "airing_at": 1796738400,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796705776,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 1,
       "changes": []
     },
@@ -3647,7 +3647,7 @@
       "airing_at": 1796740200,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796705776,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 1,
       "changes": []
     },
@@ -3659,7 +3659,7 @@
       "airing_at": 1796742000,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796705776,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 1,
       "changes": []
     },
@@ -3671,7 +3671,7 @@
       "airing_at": 1796819400,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3683,7 +3683,7 @@
       "airing_at": 1796821200,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3695,7 +3695,7 @@
       "airing_at": 1796827500,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3707,7 +3707,7 @@
       "airing_at": 1796830200,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3719,7 +3719,7 @@
       "airing_at": 1796830200,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3731,7 +3731,7 @@
       "airing_at": 1796831100,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3743,7 +3743,7 @@
       "airing_at": 1796905800,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3755,7 +3755,7 @@
       "airing_at": 1796914560,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3767,7 +3767,7 @@
       "airing_at": 1796914800,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3779,7 +3779,7 @@
       "airing_at": 1796914800,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3791,7 +3791,7 @@
       "airing_at": 1796914800,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3803,7 +3803,7 @@
       "airing_at": 1796914800,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3815,7 +3815,7 @@
       "airing_at": 1796916360,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3827,7 +3827,7 @@
       "airing_at": 1796920080,
       "first_seen_at": 1796362094,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3839,7 +3839,7 @@
       "airing_at": 1796990400,
       "first_seen_at": 1796393036,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3851,7 +3851,7 @@
       "airing_at": 1796991900,
       "first_seen_at": 1796393036,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3859,12 +3859,12 @@
       "media_id": 186742,
       "episode": 10,
       "title": "A Certain Dark Item",
-      "schedule_id": "423859",
-      "airing_at": 1796995800,
+      "schedule_id": "424973",
+      "airing_at": 1797600600,
       "first_seen_at": 1796393036,
-      "last_seen_at": 1796393036,
-      "status": "missing",
-      "missing_checks": 3,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
       "changes": [
         {
           "event_id": "186742_ep10:missing:1796659165:1796995800",
@@ -3875,6 +3875,17 @@
           "old_airing_at": 1796995800,
           "new_airing_at": null,
           "created_at": 1796659165
+        },
+        {
+          "event_id": "186742_ep10:delay:1797435243:1796995800:1797600600",
+          "type": "delay",
+          "media_id": 186742,
+          "episode": 10,
+          "title": "A Certain Dark Item",
+          "old_airing_at": 1796995800,
+          "new_airing_at": 1797600600,
+          "delta_seconds": 604800,
+          "created_at": 1797435243
         }
       ]
     },
@@ -3886,7 +3897,7 @@
       "airing_at": 1796997600,
       "first_seen_at": 1796393036,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3898,7 +3909,7 @@
       "airing_at": 1796999400,
       "first_seen_at": 1796477903,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3910,7 +3921,7 @@
       "airing_at": 1796999400,
       "first_seen_at": 1796477903,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3922,7 +3933,7 @@
       "airing_at": 1797001200,
       "first_seen_at": 1796477903,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3934,7 +3945,7 @@
       "airing_at": 1797006180,
       "first_seen_at": 1796477903,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3946,7 +3957,7 @@
       "airing_at": 1797062400,
       "first_seen_at": 1796477903,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3958,7 +3969,7 @@
       "airing_at": 1797064200,
       "first_seen_at": 1796477903,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3970,7 +3981,7 @@
       "airing_at": 1797066000,
       "first_seen_at": 1796477903,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -3978,13 +3989,25 @@
       "media_id": 212799,
       "episode": 11,
       "title": "The Seven Knights of the Marronnier Kingdom",
-      "schedule_id": "421847",
-      "airing_at": 1797067500,
+      "schedule_id": "425289",
+      "airing_at": 1797672300,
       "first_seen_at": 1796477903,
-      "last_seen_at": 1796747027,
+      "last_seen_at": 1797435243,
       "status": "scheduled",
       "missing_checks": 0,
-      "changes": []
+      "changes": [
+        {
+          "event_id": "212799_ep11:delay:1797435243:1797067500:1797672300",
+          "type": "delay",
+          "media_id": 212799,
+          "episode": 11,
+          "title": "The Seven Knights of the Marronnier Kingdom",
+          "old_airing_at": 1797067500,
+          "new_airing_at": 1797672300,
+          "delta_seconds": 604800,
+          "created_at": 1797435243
+        }
+      ]
     },
     "180894_ep11": {
       "media_id": 180894,
@@ -3994,7 +4017,7 @@
       "airing_at": 1797076800,
       "first_seen_at": 1796477903,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4006,7 +4029,7 @@
       "airing_at": 1797080400,
       "first_seen_at": 1796477903,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4018,7 +4041,7 @@
       "airing_at": 1797082200,
       "first_seen_at": 1796477903,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4030,7 +4053,7 @@
       "airing_at": 1797084000,
       "first_seen_at": 1796565002,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4042,7 +4065,7 @@
       "airing_at": 1797085800,
       "first_seen_at": 1796565002,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4054,7 +4077,7 @@
       "airing_at": 1797086700,
       "first_seen_at": 1796565002,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4066,7 +4089,7 @@
       "airing_at": 1797087600,
       "first_seen_at": 1796565002,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4078,7 +4101,7 @@
       "airing_at": 1797089400,
       "first_seen_at": 1796565002,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4090,7 +4113,7 @@
       "airing_at": 1797093000,
       "first_seen_at": 1796565002,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4102,7 +4125,7 @@
       "airing_at": 1797147000,
       "first_seen_at": 1796565002,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4114,7 +4137,7 @@
       "airing_at": 1797148800,
       "first_seen_at": 1796565002,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4126,7 +4149,7 @@
       "airing_at": 1797165000,
       "first_seen_at": 1796565002,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4138,7 +4161,7 @@
       "airing_at": 1797166800,
       "first_seen_at": 1796565002,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4150,7 +4173,7 @@
       "airing_at": 1797171300,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4162,7 +4185,7 @@
       "airing_at": 1797172200,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4174,7 +4197,7 @@
       "airing_at": 1797172200,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4186,7 +4209,7 @@
       "airing_at": 1797172200,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4198,7 +4221,7 @@
       "airing_at": 1797172200,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4210,7 +4233,7 @@
       "airing_at": 1797173100,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4222,7 +4245,7 @@
       "airing_at": 1797174000,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4234,7 +4257,7 @@
       "airing_at": 1797177900,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4246,7 +4269,7 @@
       "airing_at": 1797178800,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4258,7 +4281,7 @@
       "airing_at": 1797184800,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4270,7 +4293,7 @@
       "airing_at": 1797251400,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4282,7 +4305,7 @@
       "airing_at": 1797253200,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4294,7 +4317,7 @@
       "airing_at": 1797256800,
       "first_seen_at": 1796659165,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4306,7 +4329,7 @@
       "airing_at": 1797267600,
       "first_seen_at": 1796705776,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4318,7 +4341,7 @@
       "airing_at": 1797337500,
       "first_seen_at": 1796747027,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4330,7 +4353,7 @@
       "airing_at": 1797339600,
       "first_seen_at": 1796747027,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4342,7 +4365,7 @@
       "airing_at": 1797343200,
       "first_seen_at": 1796747027,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4354,7 +4377,7 @@
       "airing_at": 1797343200,
       "first_seen_at": 1796747027,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4366,7 +4389,7 @@
       "airing_at": 1797345000,
       "first_seen_at": 1796747027,
       "last_seen_at": 1796747027,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -4378,6 +4401,630 @@
       "airing_at": 1797346800,
       "first_seen_at": 1796747027,
       "last_seen_at": 1796747027,
+      "status": "elapsed",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "172192_ep11": {
+      "media_id": 172192,
+      "episode": 11,
+      "title": "A Returner's Magic Should be Special Season 2",
+      "schedule_id": "420126",
+      "airing_at": 1797435900,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "206401_ep12": {
+      "media_id": 206401,
+      "episode": 12,
+      "title": "FX Fighter Kurumi-chan",
+      "schedule_id": "419091",
+      "airing_at": 1797510600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "213805_ep12": {
+      "media_id": 213805,
+      "episode": 12,
+      "title": "The Ramparts of Ice Season 2",
+      "schedule_id": "424271",
+      "airing_at": 1797519360,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "199594_ep11": {
+      "media_id": 199594,
+      "episode": 11,
+      "title": "TETSURYO! Meet With Tetsudou Musume",
+      "schedule_id": "418970",
+      "airing_at": 1797519600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "217009_ep1": {
+      "media_id": 217009,
+      "episode": 1,
+      "title": "Gals Fiction THE ANIMATION",
+      "schedule_id": "420286",
+      "airing_at": 1797519600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "212144_ep12": {
+      "media_id": 212144,
+      "episode": 12,
+      "title": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
+      "schedule_id": "421812",
+      "airing_at": 1797519600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "180136_ep25": {
+      "media_id": 180136,
+      "episode": 25,
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "schedule_id": "417010",
+      "airing_at": 1797521160,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "212503_ep11": {
+      "media_id": 212503,
+      "episode": 11,
+      "title": "The Iceblade Sorcerer Shall Rule the World II",
+      "schedule_id": "418830",
+      "airing_at": 1797524880,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "203275_ep8": {
+      "media_id": 203275,
+      "episode": 8,
+      "title": "Devils' Crest",
+      "schedule_id": "423204",
+      "airing_at": 1797595200,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "216895_ep12": {
+      "media_id": 216895,
+      "episode": 12,
+      "title": "Welsh & Shedar",
+      "schedule_id": "424371",
+      "airing_at": 1797596700,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "195516_ep12": {
+      "media_id": 195516,
+      "episode": 12,
+      "title": "The Apothecary Diaries Season 3",
+      "schedule_id": "425266",
+      "airing_at": 1797602400,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "205909_ep11": {
+      "media_id": 205909,
+      "episode": 11,
+      "title": "Firefly Wedding",
+      "schedule_id": "418475",
+      "airing_at": 1797604200,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "204650_ep12": {
+      "media_id": 204650,
+      "episode": 12,
+      "title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
+      "schedule_id": "422246",
+      "airing_at": 1797604200,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "203490_ep24": {
+      "media_id": 203490,
+      "episode": 24,
+      "title": "Please Excuse My Younger Brothers",
+      "schedule_id": "421099",
+      "airing_at": 1797606000,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "178083_ep12": {
+      "media_id": 178083,
+      "episode": 12,
+      "title": "Tokyo Revengers: War of the Three Titans Arc",
+      "schedule_id": "424297",
+      "airing_at": 1797610980,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "8687_ep946": {
+      "media_id": 8687,
+      "episode": 946,
+      "title": "Doraemon (2005)",
+      "schedule_id": "380074",
+      "airing_at": 1797667200,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "195571_ep11": {
+      "media_id": 195571,
+      "episode": 11,
+      "title": "The Vermilion Mask",
+      "schedule_id": "422498",
+      "airing_at": 1797669000,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "235_ep1224": {
+      "media_id": 235,
+      "episode": 1224,
+      "title": "Detective Conan",
+      "schedule_id": "424106",
+      "airing_at": 1797670800,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "180894_ep12": {
+      "media_id": 180894,
+      "episode": 12,
+      "title": "Romelia War Chronicle",
+      "schedule_id": "419835",
+      "airing_at": 1797681600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "187402_ep13": {
+      "media_id": 187402,
+      "episode": 13,
+      "title": "A Tale of the Secret Saint",
+      "schedule_id": "421893",
+      "airing_at": 1797685200,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "195604_ep12": {
+      "media_id": 195604,
+      "episode": 12,
+      "title": "Black Clover Season 2",
+      "schedule_id": "419561",
+      "airing_at": 1797688800,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "199007_ep11": {
+      "media_id": 199007,
+      "episode": 11,
+      "title": "#I'm Looking For a Zombie",
+      "schedule_id": "423123",
+      "airing_at": 1797690600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "203473_ep11": {
+      "media_id": 203473,
+      "episode": 11,
+      "title": "HORROR COLLECTOR",
+      "schedule_id": "420250",
+      "airing_at": 1797691500,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "169581_ep13": {
+      "media_id": 169581,
+      "episode": 13,
+      "title": "Magical Explorer",
+      "schedule_id": "422404",
+      "airing_at": 1797692400,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "191656_ep11": {
+      "media_id": 191656,
+      "episode": 11,
+      "title": "Even the Student Council Has Its Holes!",
+      "schedule_id": "424446",
+      "airing_at": 1797694200,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "202250_ep12": {
+      "media_id": 202250,
+      "episode": 12,
+      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "schedule_id": "419573",
+      "airing_at": 1797697800,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "189123_ep11": {
+      "media_id": 189123,
+      "episode": 11,
+      "title": "Blue Box Season 2",
+      "schedule_id": "423034",
+      "airing_at": 1797751800,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "213657_ep11": {
+      "media_id": 213657,
+      "episode": 11,
+      "title": "Mission: Yozakura Family Season 2 Part 2",
+      "schedule_id": "422233",
+      "airing_at": 1797753600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "186541_ep12": {
+      "media_id": 186541,
+      "episode": 12,
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "schedule_id": "425322",
+      "airing_at": 1797769800,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "202079_ep12": {
+      "media_id": 202079,
+      "episode": 12,
+      "title": "Uncle's Obsession with Cute Things",
+      "schedule_id": "418260",
+      "airing_at": 1797771600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "206814_ep11": {
+      "media_id": 206814,
+      "episode": 11,
+      "title": "Dragon Ball Super: Beerus",
+      "schedule_id": "424309",
+      "airing_at": 1797776100,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "205896_ep11": {
+      "media_id": 205896,
+      "episode": 11,
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "schedule_id": "419259",
+      "airing_at": 1797777000,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "200455_ep12": {
+      "media_id": 200455,
+      "episode": 12,
+      "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "schedule_id": "419621",
+      "airing_at": 1797777000,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "199426_ep12": {
+      "media_id": 199426,
+      "episode": 12,
+      "title": "HOTEL INHUMANS Season 2",
+      "schedule_id": "422110",
+      "airing_at": 1797777900,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "209463_ep12": {
+      "media_id": 209463,
+      "episode": 12,
+      "title": "From Far Away",
+      "schedule_id": "417508",
+      "airing_at": 1797778800,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "211877_ep12": {
+      "media_id": 211877,
+      "episode": 12,
+      "title": "My Girlfriend's Friend",
+      "schedule_id": "419337",
+      "airing_at": 1797782700,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "208025_ep12": {
+      "media_id": 208025,
+      "episode": 12,
+      "title": "I'm Dating a Dark Summoner",
+      "schedule_id": "419212",
+      "airing_at": 1797783600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "218217_ep12": {
+      "media_id": 218217,
+      "episode": 12,
+      "title": "I’m Dating a Dark Summoner Omake Shorts",
+      "schedule_id": "422537",
+      "airing_at": 1797789600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "207191_ep12": {
+      "media_id": 207191,
+      "episode": 12,
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "schedule_id": "420076",
+      "airing_at": 1797856200,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "209219_ep12": {
+      "media_id": 209219,
+      "episode": 12,
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "schedule_id": "423422",
+      "airing_at": 1797858000,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "204011_ep9": {
+      "media_id": 204011,
+      "episode": 9,
+      "title": "PSYREN",
+      "schedule_id": "424242",
+      "airing_at": 1797861600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "160803_ep12": {
+      "media_id": 160803,
+      "episode": 12,
+      "title": "MAGICAL GIRL RAISING PROJECT restart",
+      "schedule_id": "418913",
+      "airing_at": 1797872400,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "206949_ep12": {
+      "media_id": 206949,
+      "episode": 12,
+      "title": "Nia Liston: The Merciless Maiden",
+      "schedule_id": "424322",
+      "airing_at": 1797942300,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "209502_ep12": {
+      "media_id": 209502,
+      "episode": 12,
+      "title": "The Cold Sato-san is Only Sweet to Me",
+      "schedule_id": "420427",
+      "airing_at": 1797944400,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "200294_ep12": {
+      "media_id": 200294,
+      "episode": 12,
+      "title": "Super Psychic Policeman Chojo",
+      "schedule_id": "418488",
+      "airing_at": 1797948000,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "198727_ep11": {
+      "media_id": 198727,
+      "episode": 11,
+      "title": "Chitose Is in the Ramune Bottle 2nd Cour",
+      "schedule_id": "422548",
+      "airing_at": 1797948000,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "187990_ep11": {
+      "media_id": 187990,
+      "episode": 11,
+      "title": "Battle Spirits [Re] Zekkai No Ku",
+      "schedule_id": "425045",
+      "airing_at": 1797948000,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "187316_ep12": {
+      "media_id": 187316,
+      "episode": 12,
+      "title": "Suikoden",
+      "schedule_id": "422451",
+      "airing_at": 1797949800,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "207329_ep12": {
+      "media_id": 207329,
+      "episode": 12,
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "schedule_id": "423628",
+      "airing_at": 1797951600,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "152677_ep12": {
+      "media_id": 152677,
+      "episode": 12,
+      "title": "The Detective Is Already Dead Season 2",
+      "schedule_id": "422066",
+      "airing_at": 1798029000,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "211778_ep12": {
+      "media_id": 211778,
+      "episode": 12,
+      "title": "The World's Strongest Witch",
+      "schedule_id": "420163",
+      "airing_at": 1798030800,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "213068_ep12": {
+      "media_id": 213068,
+      "episode": 12,
+      "title": "Dandivine",
+      "schedule_id": "419823",
+      "airing_at": 1798039800,
+      "first_seen_at": 1797435243,
+      "last_seen_at": 1797435243,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
