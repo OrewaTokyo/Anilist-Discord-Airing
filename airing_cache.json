@@ -1,6 +1,6 @@
 {
   "username": "Orewatokyo",
-  "updated_at": 1797940665,
+  "updated_at": 1798026274,
   "media_ids": [
     20,
     21,
@@ -405,6 +405,7 @@
     138565,
     139092,
     139095,
+    139311,
     139518,
     139587,
     140960,
@@ -2571,6 +2572,10 @@
       "status": "COMPLETED"
     },
     {
+      "media_id": 139311,
+      "status": "COMPLETED"
+    },
+    {
       "media_id": 139518,
       "status": "COMPLETED"
     },
@@ -2820,7 +2825,7 @@
     },
     {
       "media_id": 154587,
-      "status": "PLANNING"
+      "status": "CURRENT"
     },
     {
       "media_id": 154692,
@@ -2892,7 +2897,7 @@
     },
     {
       "media_id": 159042,
-      "status": "CURRENT"
+      "status": "COMPLETED"
     },
     {
       "media_id": 159076,
@@ -3716,7 +3721,7 @@
     },
     {
       "media_id": 187402,
-      "status": "CURRENT"
+      "status": "COMPLETED"
     },
     {
       "media_id": 187404,
@@ -4384,7 +4389,7 @@
     },
     {
       "media_id": 207329,
-      "status": "CURRENT"
+      "status": "COMPLETED"
     },
     {
       "media_id": 207674,
@@ -4456,7 +4461,7 @@
     },
     {
       "media_id": 209502,
-      "status": "CURRENT"
+      "status": "COMPLETED"
     },
     {
       "media_id": 209504,
@@ -4632,7 +4637,7 @@
     },
     {
       "media_id": 214443,
-      "status": "PLANNING"
+      "status": "CURRENT"
     },
     {
       "media_id": 214461,
@@ -4740,7 +4745,7 @@
     },
     {
       "media_id": 218931,
-      "status": "PLANNING"
+      "status": "COMPLETED"
     },
     {
       "media_id": 219063,
