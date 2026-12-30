@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": 1798548998,
+  "updated_at": 1798632512,
   "airings": {
     "203275_ep1": {
       "media_id": 203275,
@@ -5468,7 +5468,7 @@
       "airing_at": 1798552800,
       "first_seen_at": 1798026274,
       "last_seen_at": 1798548998,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -5480,7 +5480,7 @@
       "airing_at": 1798556400,
       "first_seen_at": 1798113035,
       "last_seen_at": 1798548998,
-      "status": "scheduled",
+      "status": "elapsed",
       "missing_checks": 0,
       "changes": []
     },
@@ -5491,7 +5491,7 @@
       "schedule_id": "422067",
       "airing_at": 1798633800,
       "first_seen_at": 1798113035,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5503,7 +5503,7 @@
       "schedule_id": "423913",
       "airing_at": 1798642800,
       "first_seen_at": 1798113035,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5515,7 +5515,7 @@
       "schedule_id": "425907",
       "airing_at": 1798727400,
       "first_seen_at": 1798199033,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5527,7 +5527,7 @@
       "schedule_id": "423206",
       "airing_at": 1798804800,
       "first_seen_at": 1798283566,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5539,7 +5539,7 @@
       "schedule_id": "424460",
       "airing_at": 1798810200,
       "first_seen_at": 1798283566,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5551,7 +5551,7 @@
       "schedule_id": "423861",
       "airing_at": 1798819200,
       "first_seen_at": 1798283566,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5563,7 +5563,7 @@
       "schedule_id": "380076",
       "airing_at": 1798876800,
       "first_seen_at": 1798283566,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5575,7 +5575,7 @@
       "schedule_id": "424108",
       "airing_at": 1798880400,
       "first_seen_at": 1798283566,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5588,9 +5588,20 @@
       "airing_at": 1798881900,
       "first_seen_at": 1798283566,
       "last_seen_at": 1798370515,
-      "status": "scheduled",
-      "missing_checks": 2,
-      "changes": []
+      "status": "missing",
+      "missing_checks": 3,
+      "changes": [
+        {
+          "event_id": "212799_ep13:missing:1798632512:1798881900",
+          "type": "missing",
+          "media_id": 212799,
+          "episode": 13,
+          "title": "The Seven Knights of the Marronnier Kingdom",
+          "old_airing_at": 1798881900,
+          "new_airing_at": null,
+          "created_at": 1798632512
+        }
+      ]
     },
     "214969_ep1": {
       "media_id": 214969,
@@ -5599,7 +5610,7 @@
       "schedule_id": "426025",
       "airing_at": 1798984800,
       "first_seen_at": 1798464933,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5611,7 +5622,7 @@
       "schedule_id": "424384",
       "airing_at": 1798986600,
       "first_seen_at": 1798464933,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5623,7 +5634,7 @@
       "schedule_id": "425800",
       "airing_at": 1798988400,
       "first_seen_at": 1798464933,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5635,7 +5646,7 @@
       "schedule_id": "424916",
       "airing_at": 1798992000,
       "first_seen_at": 1798464933,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5647,7 +5658,7 @@
       "schedule_id": "424892",
       "airing_at": 1798992300,
       "first_seen_at": 1798464933,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5659,7 +5670,7 @@
       "schedule_id": "424904",
       "airing_at": 1798992300,
       "first_seen_at": 1798464933,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5671,7 +5682,7 @@
       "schedule_id": "424987",
       "airing_at": 1799065800,
       "first_seen_at": 1798464933,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5683,7 +5694,7 @@
       "schedule_id": "423062",
       "airing_at": 1799071200,
       "first_seen_at": 1798548998,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5695,7 +5706,7 @@
       "schedule_id": "426221",
       "airing_at": 1799074800,
       "first_seen_at": 1798548998,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
@@ -5707,7 +5718,67 @@
       "schedule_id": "425946",
       "airing_at": 1799151900,
       "first_seen_at": 1798548998,
-      "last_seen_at": 1798548998,
+      "last_seen_at": 1798632512,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "217433_ep1": {
+      "media_id": 217433,
+      "episode": 1,
+      "title": "Mera×Death: Shinigami to Boku no Ijou na Koi",
+      "schedule_id": "424940",
+      "airing_at": 1799154000,
+      "first_seen_at": 1798632512,
+      "last_seen_at": 1798632512,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "199590_ep1": {
+      "media_id": 199590,
+      "episode": 1,
+      "title": "Tales of Matsurika: The Girl Who Never Forgets",
+      "schedule_id": "425546",
+      "airing_at": 1799157600,
+      "first_seen_at": 1798632512,
+      "last_seen_at": 1798632512,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "187316_ep13": {
+      "media_id": 187316,
+      "episode": 13,
+      "title": "Suikoden",
+      "schedule_id": "425970",
+      "airing_at": 1799159400,
+      "first_seen_at": 1798632512,
+      "last_seen_at": 1798632512,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "188892_ep1": {
+      "media_id": 188892,
+      "episode": 1,
+      "title": "Medaka Kuroiwa is Impervious to My Charms Season 2",
+      "schedule_id": "424515",
+      "airing_at": 1799161200,
+      "first_seen_at": 1798632512,
+      "last_seen_at": 1798632512,
+      "status": "scheduled",
+      "missing_checks": 0,
+      "changes": []
+    },
+    "202282_ep3": {
+      "media_id": 202282,
+      "episode": 3,
+      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "schedule_id": "426007",
+      "airing_at": 1799161200,
+      "first_seen_at": 1798632512,
+      "last_seen_at": 1798632512,
       "status": "scheduled",
       "missing_checks": 0,
       "changes": []
