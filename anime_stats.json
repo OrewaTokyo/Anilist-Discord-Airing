@@ -1,46 +1,46 @@
 {
   "latest_snapshot": {
-    "generated_at": 1798808673,
+    "generated_at": 1798890097,
     "list_anime": 966,
     "tracked_anime": 966,
     "status_counts": {
       "COMPLETED": 564,
-      "CURRENT": 58,
+      "CURRENT": 60,
       "DROPPED": 7,
       "PAUSED": 8,
-      "PLANNING": 329,
+      "PLANNING": 327,
       "REPEATING": 0
     },
     "category_counts": {
       "favourite": 0,
-      "watching": 58,
+      "watching": 60,
       "muted": 0,
-      "other": 908
+      "other": 906
     },
-    "upcoming_next_24h": 5,
-    "upcoming_next_7d": 34,
+    "upcoming_next_24h": 1,
+    "upcoming_next_7d": 41,
     "schedule_events_last_7d": {
-      "delay": 0,
+      "delay": 1,
       "moved_earlier": 0,
       "schedule_replaced": 0,
       "missing": 1,
       "restored": 0
     }
   },
-  "updated_at": 1798808673,
+  "updated_at": 1798890097,
   "delivery": {
-    "anilist_requests": 1013,
+    "anilist_requests": 1035,
     "anilist_errors": 0,
     "anilist_retries": 0,
-    "discord_requests": 171,
-    "discord_successes": 171,
+    "discord_requests": 175,
+    "discord_successes": 175,
     "discord_errors": 0,
     "discord_retries": 0,
-    "reminders_sent": 174,
-    "intelligence_events_sent": 26,
-    "morning_digests_sent": 47,
+    "reminders_sent": 175,
+    "intelligence_events_sent": 28,
+    "morning_digests_sent": 48,
     "weekly_calendars_sent": 7,
-    "last_run_at": 1798808673,
+    "last_run_at": 1798890097,
     "last_run_api_errors": 0,
     "last_run_discord_errors": 0
   },
@@ -627,9 +627,20 @@
       "intelligence_events_sent": 0,
       "morning_digest_sent": true,
       "weekly_calendar_sent": false
+    },
+    {
+      "at": 1798890097,
+      "anilist_requests": 22,
+      "anilist_errors": 0,
+      "discord_requests": 4,
+      "discord_errors": 0,
+      "reminders_sent": 1,
+      "intelligence_events_sent": 2,
+      "morning_digest_sent": true,
+      "weekly_calendar_sent": false
     }
   ],
-  "last_morning_digest_date": "2027-01-01",
+  "last_morning_digest_date": "2027-01-02",
   "last_weekly_calendar": "2026-W53",
   "last_weekly_report": "2026-W53",
   "weekly_reports": [
